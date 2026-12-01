@@ -5,8 +5,8 @@
     "aw1_queue:transport_error",
     "chat_latest:transport_error"
   ],
-  "fetched_at": "2026-11-30T23:13:16Z",
-  "generated_at": "2026-11-30T23:13:16Z",
+  "fetched_at": "2026-12-01T12:01:52Z",
+  "generated_at": "2026-12-01T12:01:52Z",
   "github_actions": true,
   "network": "GitHub Actions hosted runner",
   "no_fake_pass": true,
@@ -14,36 +14,36 @@
   "repository": "muahosting/aw1-public-truth-watchdog",
   "results": [
     {
-      "detail": "HTTP Error 503: Service Unavailable",
-      "elapsed_ms": 946,
+      "detail": "HTTP Error 410: Gone",
+      "elapsed_ms": 874,
       "error": "HTTPError",
       "name": "aw1_latest",
       "url": "https://aw1.awai.vn/log/latest.json"
     },
     {
-      "detail": "HTTP Error 503: Service Unavailable",
-      "elapsed_ms": 695,
+      "detail": "HTTP Error 410: Gone",
+      "elapsed_ms": 630,
       "error": "HTTPError",
       "name": "aw1_index",
       "url": "https://aw1.awai.vn/log/"
     },
     {
-      "detail": "HTTP Error 503: Service Unavailable",
-      "elapsed_ms": 927,
+      "detail": "HTTP Error 410: Gone",
+      "elapsed_ms": 843,
       "error": "HTTPError",
       "name": "aw1_queue",
       "url": "https://aw1.awai.vn/log/model_improvement_queue_public.json"
     },
     {
       "detail": "HTTP Error 404: Not Found",
-      "elapsed_ms": 733,
+      "elapsed_ms": 908,
       "error": "HTTPError",
       "name": "chat_latest",
       "url": "https://chat.awai.vn/log/latest.json"
     }
   ],
   "run_attempt": "1",
-  "run_id": "46534589637",
+  "run_id": "46642113088",
   "runner_os": "Linux",
   "vantage_id": "external_github_actions",
   "verdict": "FAIL"
