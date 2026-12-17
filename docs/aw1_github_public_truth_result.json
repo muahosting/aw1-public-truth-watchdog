@@ -5,8 +5,8 @@
     "aw1_queue:transport_error",
     "chat_latest:transport_error"
   ],
-  "fetched_at": "2026-12-16T23:22:27Z",
-  "generated_at": "2026-12-16T23:22:27Z",
+  "fetched_at": "2026-12-17T03:26:51Z",
+  "generated_at": "2026-12-17T03:26:51Z",
   "github_actions": true,
   "network": "GitHub Actions hosted runner",
   "no_fake_pass": true,
@@ -14,36 +14,36 @@
   "repository": "muahosting/aw1-public-truth-watchdog",
   "results": [
     {
-      "detail": "<urlopen error [Errno 113] No route to host>",
-      "elapsed_ms": 3358,
-      "error": "URLError",
+      "detail": "HTTP Error 410: Gone",
+      "elapsed_ms": 728,
+      "error": "HTTPError",
       "name": "aw1_latest",
       "url": "https://aw1.awai.vn/log/latest.json"
     },
     {
-      "detail": "<urlopen error [Errno 113] No route to host>",
-      "elapsed_ms": 3139,
-      "error": "URLError",
+      "detail": "HTTP Error 410: Gone",
+      "elapsed_ms": 725,
+      "error": "HTTPError",
       "name": "aw1_index",
       "url": "https://aw1.awai.vn/log/"
     },
     {
-      "detail": "<urlopen error [Errno 113] No route to host>",
-      "elapsed_ms": 3100,
-      "error": "URLError",
+      "detail": "HTTP Error 410: Gone",
+      "elapsed_ms": 726,
+      "error": "HTTPError",
       "name": "aw1_queue",
       "url": "https://aw1.awai.vn/log/model_improvement_queue_public.json"
     },
     {
       "detail": "HTTP Error 404: Not Found",
-      "elapsed_ms": 698,
+      "elapsed_ms": 734,
       "error": "HTTPError",
       "name": "chat_latest",
       "url": "https://chat.awai.vn/log/latest.json"
     }
   ],
   "run_attempt": "1",
-  "run_id": "49930789068",
+  "run_id": "49967678712",
   "runner_os": "Linux",
   "vantage_id": "external_github_actions",
   "verdict": "FAIL"
