@@ -5,8 +5,8 @@
     "aw1_queue:transport_error",
     "chat_latest:transport_error"
   ],
-  "fetched_at": "2026-12-23T17:47:19Z",
-  "generated_at": "2026-12-23T17:47:19Z",
+  "fetched_at": "2026-12-23T22:43:54Z",
+  "generated_at": "2026-12-23T22:43:54Z",
   "github_actions": true,
   "network": "GitHub Actions hosted runner",
   "no_fake_pass": true,
@@ -15,35 +15,35 @@
   "results": [
     {
       "detail": "HTTP Error 410: Gone",
-      "elapsed_ms": 926,
+      "elapsed_ms": 945,
       "error": "HTTPError",
       "name": "aw1_latest",
       "url": "https://aw1.awai.vn/log/latest.json"
     },
     {
       "detail": "HTTP Error 410: Gone",
-      "elapsed_ms": 915,
+      "elapsed_ms": 926,
       "error": "HTTPError",
       "name": "aw1_index",
       "url": "https://aw1.awai.vn/log/"
     },
     {
       "detail": "HTTP Error 410: Gone",
-      "elapsed_ms": 913,
+      "elapsed_ms": 686,
       "error": "HTTPError",
       "name": "aw1_queue",
       "url": "https://aw1.awai.vn/log/model_improvement_queue_public.json"
     },
     {
       "detail": "HTTP Error 404: Not Found",
-      "elapsed_ms": 931,
+      "elapsed_ms": 922,
       "error": "HTTPError",
       "name": "chat_latest",
       "url": "https://chat.awai.vn/log/latest.json"
     }
   ],
   "run_attempt": "1",
-  "run_id": "51398468833",
+  "run_id": "51456074376",
   "runner_os": "Linux",
   "vantage_id": "external_github_actions",
   "verdict": "FAIL"
